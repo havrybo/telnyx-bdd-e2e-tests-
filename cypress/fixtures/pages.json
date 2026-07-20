@@ -1,0 +1,8 @@
+{
+    "home": "/",
+    "contactUs": "/contact-us",
+    "pricing": "/pricing",
+    "solutionsHealthcare": "/solutions/healthcare",
+    "ourNetwork": "/our-network",
+    "invalidProduct": "/products/this-does-not-exist"
+}
